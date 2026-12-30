@@ -8,7 +8,7 @@
 ## Engineering workflow
 - Work on a scoped issue in an isolated branch/worktree. Do not edit `main` directly.
 - Use Conventional Commits for every new commit and PR title: `<type>: <imperative summary>`. Start with a lowercase type such as `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `ci`, `build`, or `chore`; use a single space after the colon. Keep the summary specific to the change. Do not rewrite existing `main` history.
-- State assumptions, changed files, and test results in the PR. Keep changes focused.
+- Keep PR descriptions short and easy to scan. Use brief headings (for example, Summary, Checks, Before merge) and group changed paths. State any material assumptions, relevant test results, and remaining review steps without a long narrative. Keep changes focused.
 - Run relevant lint, typecheck, tests, and build commands when they exist. Do not claim checks that were not run.
 - Update the relevant project documents when an accepted product or architecture decision changes.
 - Do not merge or deploy. The project owner decides whether to merge.
