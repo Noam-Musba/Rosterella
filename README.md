@@ -12,7 +12,7 @@ Product discovery and initial architecture are documented in [`docs/`](docs/). T
 
 ## Local setup
 
-Prerequisites: Node.js 24.19.0 and pnpm 11.25.0.
+Prerequisites: Node.js 26.15.1 LTS and pnpm 12.31.0.
 
 ```sh
 pnpm install --frozen-lockfile

@@ -10,6 +10,7 @@
 - Product scope is civilian and non-operational administrative scheduling only.
 - Commit messages and PR titles use Conventional Commits (`<type>: <imperative summary>`). This applies to new work; existing `main` history remains unchanged (2026-12-30).
 - PR descriptions use short headings and concise summaries of scope, changed paths, and remaining review steps. GitHub shows checks separately. Use `Fixes #<issue>` only when the PR fully resolves the issue; otherwise use `Refs #<issue>` (2026-12-30).
+- M0.0 pins the latest compatible stable toolchain checked on 2026-12-30: Node 26.15.1 LTS, pnpm 12.31.0, TypeScript 6.0.3, and current stable GitHub Actions release tags. TypeScript 7.1.2 is deferred because typescript-eslint 8.79.0 requires TypeScript <6.1.0; React 19.3.1 and other direct app dependencies were current at audit time.
 
 ## Open implementation checks
 - Verify current compatible versions, especially Better Auth + Fastify + Prisma, before install.

@@ -1,9 +1,9 @@
 {
   "name": "rosterella",
   "private": true,
-  "packageManager": "pnpm@11.25.0",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
-    "node": ">=24 <25"
+    "node": ">=26 <27"
   },
   "scripts": {
     "lint": "eslint .",
@@ -13,9 +13,9 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "24.10.1",
+    "@types/node": "26.6.12",
     "eslint": "10.17.0",
-    "typescript": "5.9.3",
+    "typescript": "6.0.3",
     "typescript-eslint": "8.79.0",
     "vitest": "5.1.2"
   }
