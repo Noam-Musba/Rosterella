@@ -1,0 +1,13 @@
+{
+  "name": "@rosterella/api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "fastify": "5.12.10"
+  }
+}

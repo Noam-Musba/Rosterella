@@ -8,15 +8,21 @@ Rosterella is for civilian and non-operational administrative scheduling. It is 
 
 ## Project status
 
-Product discovery and initial architecture are documented in [`docs/`](docs/). Development is local-first. The GitHub remote has not yet been created because this environment is not signed in to a GitHub account.
+Product discovery and initial architecture are documented in [`docs/`](docs/). The public [GitHub repository](https://github.com/Noam-Musba/Rosterella) exists. M0.0 foundation work is in progress; the local Web and API packages are only starter shells.
 
 ## Local setup
 
-Prerequisites: Node.js 24 LTS and pnpm 11.25.0. Application packages are not scaffolded yet.
+Prerequisites: Node.js 24.19.0 and pnpm 11.25.0.
 
 ```sh
 pnpm install --frozen-lockfile
+pnpm lint
+pnpm typecheck
+pnpm test
+pnpm build
 ```
+
+For local development, run `pnpm --filter @rosterella/web dev` or build and run the API with `pnpm --filter @rosterella/api start`. The API currently has no product routes; the Web page is a static foundation placeholder. Do not enter real personal or organizational data.
 
 ## Documents
 

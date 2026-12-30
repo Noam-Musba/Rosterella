@@ -8,9 +8,10 @@
 - Node.js LTS, Fastify, REST/OpenAPI, Zod, PostgreSQL, Prisma, Better Auth pending compatibility check.
 - Vitest, Playwright, GitHub Actions, Docker Compose, Codex.
 - Product scope is civilian and non-operational administrative scheduling only.
+- Commit messages and PR titles use Conventional Commits (`<type>: <imperative summary>`). This applies to new work; existing `main` history remains unchanged (2026-12-30).
 
 ## Open implementation checks
 - Verify current compatible versions, especially Better Auth + Fastify + Prisma, before install.
-- Create the GitHub remote and configure main-branch rules after GitHub authentication is available.
+- The public GitHub remote exists. The active main ruleset requires a formal approval and code-owner review; the owner clarified that a future review agent will approve or request changes, while the owner retains the merge decision and admin bypass. Verify the intended reviewer identity and required CI context before M0.0 completion.
 - Domain and trademark status for Rosterella have not been verified.
 - Cloud provider comparison is deferred until deployment is needed.
