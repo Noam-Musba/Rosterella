@@ -9,7 +9,7 @@
 - Vitest, Playwright, GitHub Actions, Docker Compose, Codex.
 - Product scope is civilian and non-operational administrative scheduling only.
 - Commit messages and PR titles use Conventional Commits (`<type>: <imperative summary>`). This applies to new work; existing `main` history remains unchanged (2026-12-30).
-- PR descriptions use short headings and concise summaries of scope, changed paths, checks, and remaining review steps (2026-12-30).
+- PR descriptions use short headings and concise summaries of scope, changed paths, and remaining review steps. GitHub shows checks separately. Use `Fixes #<issue>` only when the PR fully resolves the issue; otherwise use `Refs #<issue>` (2026-12-30).
 
 ## Open implementation checks
 - Verify current compatible versions, especially Better Auth + Fastify + Prisma, before install.
